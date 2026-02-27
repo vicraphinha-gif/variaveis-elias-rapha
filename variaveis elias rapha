@@ -1,0 +1,39 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // Tipos de variáveis em C#
+
+        int idade = 18;
+        double precoProduto = 1.99;
+        char sexo = 'F'; // ou 'M'
+        string nome = "Elias";
+        bool ligado = true; // ou false
+
+        // C.W.L() = Console.WriteLine()
+
+        Console.WriteLine(idade);
+        Console.WriteLine(precoProduto);
+        Console.WriteLine(sexo);
+        Console.WriteLine(nome);
+        Console.WriteLine(ligado);
+
+        // Concatenar (sinal de +)
+
+        Console.WriteLine("Olá " + nome);
+
+        int x = 3;
+        int y = 2;
+
+        Console.WriteLine(x + y);
+
+        // Entrada de Dados em C#
+
+        Console.WriteLine("Digite o nome de usuário:");
+        string userName = Console.ReadLine();
+
+        Console.WriteLine("O nome de usuário é " + userName);
+    }
+}
